@@ -4,6 +4,6 @@ const hello = () => {
 
 const s = hello();
 console.log(s);
-console.log ("LDC 2025");
+console.log ("LDC 2026");
 
 module.exports = hello;

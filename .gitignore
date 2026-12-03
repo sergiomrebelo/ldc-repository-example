@@ -129,3 +129,4 @@ dist
 # config files
 .idea/
 .DS_Store
+package-lock.json
